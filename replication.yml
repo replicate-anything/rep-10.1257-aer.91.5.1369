@@ -4,8 +4,8 @@ paper:
   journal: American Economic Review
   year: 2001
   authors: Daron Acemoglu, Simon Johnson, James A. Robinson
+  source_repository: https://economics.mit.edu/people/faculty/daron-acemoglu/data-archive
   materials: folder
-  source_url: https://econ-www.mit.edu/faculty/acemoglu/data/ajr2001
   source_note: Original Stata code and data from MIT; R translations in code/tab_*.R
   dependencies:
   - haven
