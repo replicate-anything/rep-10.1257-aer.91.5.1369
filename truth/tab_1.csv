@@ -1,0 +1,12 @@
+claim_id,sample,variable,statistic,value_published,digits,tolerance,source
+t1_world_logpgp95_mean,whole_world,logpgp95,Mean,8.3,1,0.05,"AER 91(5) Table 1 col 1, p.1377"
+t1_world_logpgp95_sd,whole_world,logpgp95,SD,1.1,1,0.05,"AER 91(5) Table 1 col 1, p.1377"
+t1_world_avexpr_mean,whole_world,avexpr,Mean,7,0,0.05,"AER 91(5) Table 1 col 1, p.1377"
+t1_world_avexpr_sd,whole_world,avexpr,SD,1.8,1,0.05,"AER 91(5) Table 1 col 1, p.1377"
+t1_base_logpgp95_mean,base_sample,logpgp95,Mean,8.05,2,0.02,"AER 91(5) Table 1 col 2, p.1377; archive mean 8.06"
+t1_base_avexpr_mean,base_sample,avexpr,Mean,6.5,1,0.05,"AER 91(5) Table 1 col 2, p.1377"
+t1_base_avexpr_sd,base_sample,avexpr,SD,1.5,1,0.05,"AER 91(5) Table 1 col 2, p.1377"
+t1_base_logem4_mean,base_sample,logem4,Mean,4.7,1,0.05,"AER 91(5) Table 1 col 2, p.1377"
+t1_base_logpgp95_n,base_sample,logpgp95,N,64,0,0,"AER 91(5) Table 1 col 2, p.1377"
+t1_base_avexpr_n,base_sample,avexpr,N,64,0,0,"AER 91(5) Table 1 col 2, p.1377"
+t1_base_logem4_n,base_sample,logem4,N,64,0,0,"AER 91(5) Table 1 col 2, p.1377"

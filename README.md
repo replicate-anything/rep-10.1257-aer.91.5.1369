@@ -2,6 +2,17 @@
 
 Folder-backed replication study for [The Colonial Origins of Comparative Development](https://doi.org/10.1257/aer.91.5.1369).
 
+## Run
+
+From this study folder. Display uses baked files in `outputs/` (for example `outputs/tab_1.html`):
+
+```r
+library(replicateEverything)
+run_replication("local", "tab_1", format = TRUE)
+```
+
+Stata engine (requires Stata): `run_replication("local", "tab_1_stata", format = TRUE)`.
+
 ## Source materials
 
 Original Stata code and data are from the MIT replication page:
@@ -34,21 +45,7 @@ The `group` field ties the two engines together in Shiny (R / St buttons per row
 
 **Code tab:** Stata entries merge the runner (`code/tab_N.do`) with the substantive MIT script (`code/maketableN.do`) into a single copy-paste script with `SETUP` and `ANALYSIS` banners. R entries show only `code/tab_N.R`.
 
-## Run locally
-
-```r
-options(
-  replicateEverything.registry_root = "path/to/registry",
-  replicateEverything.use_sibling_packages = TRUE,
-  replicateEverything.study_folders_root = "path/to/monorepo"
-)
-
-# R engine
-replicateEverything::run_replication("10.1257/aer.91.5.1369", "tab_2", format = TRUE)
-
-# Stata engine (requires Stata)
-replicateEverything::run_replication("10.1257/aer.91.5.1369", "tab_2_stata", format = TRUE)
-```
+Maintainer footnote: from a monorepo checkout, set `options(replicateEverything.registry_root = "../registry", replicateEverything.use_sibling_packages = TRUE, replicateEverything.study_folders_root = "..")` before resolving this study from outside the folder.
 
 ## Notes
 

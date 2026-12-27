@@ -3,7 +3,7 @@ paper:
   title: The Colonial Origins of Comparative Development
   journal: American Economic Review
   year: 2001
-  authors: Daron Acemoglu, Simon Johnson, James A. Robinson
+  author: "Acemoglu, Daron and Johnson, Simon and Robinson, James A"
   source_repository: https://economics.mit.edu/people/faculty/daron-acemoglu/data-archive
   materials: folder
   source_note: Original Stata code and data from MIT; R translations in code/tab_*.R
@@ -42,6 +42,7 @@ steps:
   type: format
   parent: tab_1
   format: format_tab_1
+  code: code/tab_1.R
 - group: tab_1
   engine: stata
   type: table
@@ -80,6 +81,7 @@ steps:
   type: format
   parent: tab_2
   format: format_tab_2
+  code: code/tab_2.R
 - group: tab_2
   engine: stata
   type: table
@@ -118,6 +120,7 @@ steps:
   type: format
   parent: tab_3
   format: format_tab_3
+  code: code/tab_3.R
 - group: tab_3
   engine: stata
   type: table
@@ -157,6 +160,7 @@ steps:
   type: format
   parent: tab_4
   format: format_tab_4
+  code: code/tab_4.R
 - group: tab_4
   engine: stata
   type: table
@@ -196,6 +200,7 @@ steps:
   type: format
   parent: tab_5
   format: format_tab_5
+  code: code/tab_5.R
 - group: tab_5
   engine: stata
   type: table
@@ -235,6 +240,7 @@ steps:
   type: format
   parent: tab_6
   format: format_tab_6
+  code: code/tab_6.R
 - group: tab_6
   engine: stata
   type: table
@@ -274,6 +280,7 @@ steps:
   type: format
   parent: tab_7
   format: format_tab_7
+  code: code/tab_7.R
 - group: tab_7
   engine: stata
   type: table
@@ -315,6 +322,7 @@ steps:
   type: format
   parent: tab_8
   format: format_tab_8
+  code: code/tab_8.R
 - group: tab_8
   engine: stata
   type: table
