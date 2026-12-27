@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-20T19:50:40Z",
+  "steps": {
+    "tab_1": {
+      "seconds": 3.21,
+      "status": "ok",
+      "recorded_at": "2026-12-20T19:50:38Z"
+    },
+    "tab_2": {
+      "seconds": 1.37,
+      "status": "ok",
+      "recorded_at": "2026-12-20T19:50:40Z"
+    },
+    "tab_4": {
+      "seconds": 0.23,
+      "status": "ok",
+      "recorded_at": "2026-12-20T19:50:40Z"
+    }
+  }
+}
